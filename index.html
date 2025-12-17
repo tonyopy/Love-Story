@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Story | Handwoven Abel Products & Event Services</title>
+    <meta name="description" content="Shop premium handwoven Abel products from Ilocos. We offer Hand Towels, Shawls, Runners, and Blankets. Plus, book our Ultimate Selfie Mirror & Hanging Selfie bundles for your events!">
+    <meta name="keywords" content="Love Story, Abel Ilocos, Handwoven, Hand Towel, Shawl, Table Runner, Wedding Souvenirs, Selfie Mirror, Photobooth Laguna, Event Styling">
+    <meta name="author" content="Love Story">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://becsshop.ph/">
+    <meta property="og:title" content="Love Story | Handwoven Abel & Event Bundles">
+    <meta property="og:description" content="Premium artisanal gifts and event styling services. Book our Mirror Selfie & Hanging Selfie bundle for your next event!">
+    <meta property="og:image" content="selfie-photo 1.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://becsshop.ph/">
+    <meta property="twitter:title" content="Love Story | Handwoven Abel & Event Bundles">
+    <meta property="twitter:description" content="Premium artisanal gifts and event styling services. Book our Mirror Selfie & Hanging Selfie bundle for your next event!">
+    <meta property="twitter:image" content="selfie-photo 1.jpg">
+    
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for an artisanal look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Love Story</div>
+        <div class="nav-links">
+            <a href="#products">Shop</a>
+            <a href="#about">About</a>
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content animate-on-scroll">
+            <h1>Handwoven ABEL Products</h1>
+            <p>Premium, Artisanal, Gift-Ready from Ilocos Region</p>
+            <p class="pickup-info"><i class="fas fa-map-marker-alt"></i> Pickup: Calamba City, Laguna & BGC</p>
+            <a href="#products" class="btn-primary">Shop Collection</a>
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <section id="products" class="container">
+        <h2 class="section-title animate-on-scroll">Our Collection</h2>
+        <div class="product-grid" id="product-container">
+            <!-- Products will be inserted here by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Services / Bundle Section -->
+    <section id="bundles" class="container">
+        <h2 class="section-title animate-on-scroll">Event Services</h2>
+        <div class="bundle-card animate-on-scroll">
+            <div class="bundle-image">
+                <!-- Using one of your existing images if available, or a placeholder -->
+                <img src="selfie-photo 1.jpg" alt="Ultimate Selfie Bundle" onerror="this.src='https://placehold.co/600x400?text=Selfie+Bundle'">
+            </div>
+            <div class="bundle-details">
+                <h3>The Ultimate Selfie Bundle</h3>
+                <p class="subtitle">Selfie Mirror + Hanging Selfie</p>
+                <p>Offering both a hanging selfie station and a mirror selfie station as part of one package for an event. It gives your guests more value and variety, ensuring that your guests have multiple ways to capture memories.</p>
+                <button class="btn-secondary" onclick="inquireBundle()">Inquire for Event</button>
+            </div>
+        </div>
+
+        <div class="bundle-details-grid">
+            <!-- Mirror Selfie -->
+            <div class="service-card animate-on-scroll">
+                <div class="service-image">
+                    <img src="selfie-photo2.jpg" alt="Mirror Selfie" onerror="this.src='https://placehold.co/600x400?text=Mirror+Selfie'">
+                </div>
+                <div class="service-info">
+                    <h3>Mirror Selfie</h3>
+                    <p class="service-desc">A full-length mirror with a stylish frame, creating a sleek and modern look.</p>
+                    <ul class="service-features">
+                        <li>4 hours rental</li>
+                        <li>3x6 ft</li>
+                        <li>Flower Arrangement based on your motif</li>
+                        <li>Customize Decals</li>
+                        <li>Additional Setup (Candle & Tulle Fabrics)</li>
+                        <li><strong>INGRESS & EGRESS FREE</strong></li>
+                    </ul>
+                </div>
+            </div>
+        
+            <!-- Hanging Selfie -->
+            <div class="service-card animate-on-scroll">
+                <div class="service-image">
+                    <img src="selfie-photo3.jpg" alt="Hanging Selfie" onerror="this.src='https://placehold.co/600x400?text=Hanging+Selfie'">
+                </div>
+                <div class="service-info">
+                    <h3>Hanging Selfie</h3>
+                    <p class="service-desc">A beautifully designed backdrop with an option for flowers, custom signage, or any other theme to fit your event's vibe.</p>
+                    <ul class="service-features">
+                        <li>80 x 90 cm white hanging frame</li>
+                        <li>Bride and Groom name decals</li>
+                        <li>Date decals</li>
+                        <li>Floral arrangement based on theme or motif</li>
+                        <li><strong>INGRESS & EGRESS FREE</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Bag</h3>
+            <button class="close-cart" onclick="toggleCart()">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items go here -->
+            <p class="empty-cart-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cart-total">Php 0.00</span>
+            </div>
+            <button class="btn-checkout" onclick="checkout()">
+                <i class="fab fa-facebook-messenger"></i> Send Order to Messenger
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Love Story. Handwoven in Ilocos.</p>
+        <div class="socials">
+            <a href="https://www.facebook.com/becsshop.ph" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
